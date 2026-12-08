@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rahil Mirchiwala, AI/ML Engineer</title>
+<meta name="claude:search" content="Portfolio website of Rahil Mirchiwala, an AI/ML engineer and Python developer. Shows projects as pipeline diagrams, internship experience, skills, education and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fb;--ink:#142042;--soft:#4d5a7c;--line:#c5d0e6;--accent:#2849d6;--node:#fff;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101830;--ink:#e8edfa;--soft:#a9b5d4;--line:#324066;--accent:#8ea5ff;--node:#18223f;--on:#101830;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101830;--ink:#e8edfa;--soft:#a9b5d4;--line:#324066;--accent:#8ea5ff;--node:#18223f;--on:#101830;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",system-ui,sans-serif}
+main,header,footer{max-width:880px;margin:auto;padding:0 22px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(3rem,12vw,6.5rem);font-weight:800;margin:64px 0 16px;letter-spacing:-.03em}
+h2{font-size:2rem;margin:72px 0 20px}
+h3{font-size:1.3rem;margin:32px 0 4px}
+p{max-width:65ch}
+a{color:var(--accent);font-weight:600}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:20px;padding-top:20px}
+nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:var(--on);padding:10px 20px;border-radius:6px;text-decoration:none;margin:0 12px 10px 0}
+.flow{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;margin:16px 0}
+.flow li{position:relative;background:var(--node);border:1.5px solid var(--line);border-radius:6px;padding:6px 12px;font-size:.95rem}
+.flow li+li::before{content:"→";position:absolute;left:-21px;color:var(--accent)}
+.meta{color:var(--soft);margin:0}
+dl{display:grid;grid-template-columns:170px 1fr;gap:10px 20px}
+dt{font-weight:600}dd{margin:0;color:var(--soft)}
+footer{margin-top:72px;padding-bottom:48px}
+@media(max-width:560px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}.flow{flex-direction:column;align-items:flex-start;gap:24px}.flow li+li::before{content:"↓";left:14px;top:-26px}}
+header{max-width:none;padding:0 max(22px,calc((100% - 836px)/2)) 56px;background:#17255a;color:#fff;--accent:#ffd166;--on:#17255a;background-image:radial-gradient(#ffffff2b 1.5px,transparent 1.5px);background-size:26px 26px;animation:drift 12s linear infinite}
+nav a{color:#fff}
+section h3{margin-top:0}
+.box{background:var(--node);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:20px;transition:transform .25s,border-color .25s}
+.box:hover{transform:translateY(-4px);border-color:var(--accent)}
+.box .flow li{background:var(--bg);animation:pulse 4s infinite}
+.flow li:nth-child(2){animation-delay:1s!important}.flow li:nth-child(3){animation-delay:2s!important}.flow li:nth-child(4){animation-delay:3s!important}
+header>*{animation:rise .7s both}
+header h1{animation-delay:.1s}header p{animation-delay:.25s}header>a{animation-delay:.4s}
+.js .box{opacity:0;translate:0 30px;transition:opacity .6s,translate .6s,transform .25s,border-color .25s}
+.js .box.show{opacity:1;translate:0 0}
+@keyframes rise{from{opacity:0;translate:0 24px}}
+@keyframes drift{to{background-position:26px 26px}}
+@keyframes pulse{0%,25%,100%{border-color:var(--line);box-shadow:none}10%{border-color:var(--accent);box-shadow:0 0 0 4px #5c7cff44}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .box{opacity:1;translate:none}}
+h1{background:linear-gradient(100deg,#fff 40%,#ffd166,#fff 60%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:6px}
+header h1{animation:rise .7s .1s both,shine 5s 1s ease-in-out infinite}
+@keyframes shine{from{background-position:100% 0}to{background-position:0 0}}
+h2::after{content:"";display:block;width:56px;height:5px;border-radius:3px;background:var(--accent);margin-top:10px}
+#experience .box{border-left:5px solid var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--node);border:1px solid var(--line);border-radius:20px;padding:2px 12px;font-size:.95rem;color:var(--ink)}
+.btn{transition:translate .2s}.btn:hover{translate:0 -3px}
+@media(prefers-reduced-motion:reduce){header h1{animation:none}}
+</style>
+</head>
+<body>
+<header>
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<h1>Rahil Mirchiwala</h1>
+<p>AI/ML Engineer and Python developer in Vadodara, India. I build practical AI applications with machine learning and Generative AI.</p>
+<a class="btn" href="mailto:rahilmirchiwala21@gmail.com">Email me</a>
+<a href="https://github.com/RahilMirchiwala" target="_blank" rel="noopener">View GitHub</a>
+</header>
+<main>
+<section id="projects">
+<h2>Projects</h2>
+<div class="box">
+<h3>AI Document Intelligence Platform</h3>
+<p>Classifies Medical, Legal and Financial documents, trained on 12,000+ balanced documents.</p>
+<ol class="flow"><li>Document</li><li>TF-IDF + XGBoost</li><li>spaCy NER</li><li>Llama 3.3 summary</li></ol>
+<p class="meta">Python, FastAPI, XGBoost, TF-IDF, spaCy, Llama 3.3</p>
+<a href="https://github.com/RahilMirchiwala/AI-Document-Intelligence-Platform" target="_blank" rel="noopener">View code</a>
+</div>
+<div class="box">
+<h3>Client Enquiry Automation (YUGA)</h3>
+<p>Writes personalized email replies, sorts leads as Hot, Warm or Cold, and logs successful and failed emails.</p>
+<ol class="flow"><li>Customer enquiry</li><li>LLM reply and lead score</li><li>Gmail</li><li>Google Sheets log</li></ol>
+<p class="meta">n8n, Groq API, GPT-OSS-20B, JavaScript</p>
+</div>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<div class="box">
+<h3>AI/ML Intern, CudalQ</h3>
+<p class="meta">September 2026 to present</p>
+<p>Working on travel itinerary generation, hotel recommendations and price prediction.</p>
+</div>
+<div class="box">
+<h3>Machine Learning Intern, Quix Solution Pvt. Ltd.</h3>
+<p class="meta">January 2026 to May 2026</p>
+<p>Processed datasets with Pandas and NumPy, built a rule-based recommendation engine and FastAPI endpoints, and worked with Scikit-learn.</p>
+</div>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<dl>
+<dt>Programming</dt><dd>Python, SQL, JavaScript, OOP</dd>
+<dt>Machine learning</dt><dd>Scikit-learn, XGBoost, feature engineering, model evaluation, recommendation systems</dd>
+<dt>Generative AI and NLP</dt><dd>RAG, LangChain, ChromaDB, Hugging Face, OpenAI API, Llama 3.3, TF-IDF, SBERT, spaCy, NER, prompt engineering</dd>
+<dt>Development</dt><dd>FastAPI, Flask, REST APIs, Pandas, NumPy, unit testing</dd>
+<dt>Tools</dt><dd>n8n, API automation, web scraping, Git, GitHub, Docker, AWS, Render</dd>
+</dl>
+<h2>Education</h2>
+<h3>B.Tech, Computer Science and Engineering</h3>
+<p class="meta">Parul University, 2022 to 2026. CGPA 7.56/10</p>
+<p>Certifications: Data Science and Python Programming.</p>
+</section>
+</main>
+<footer id="contact">
+<div class="box">
+<h2 style="margin-top:0">Let’s talk</h2>
+<p>I’m looking for AI Engineer and ML Engineer roles. If you’re hiring or have a project in mind, send me a message.</p>
+<p class="meta">Vadodara, Gujarat, India</p>
+<p><a href="mailto:rahilmirchiwala21@gmail.com">rahilmirchiwala21@gmail.com</a></p>
+<a class="btn" href="mailto:rahilmirchiwala21@gmail.com?subject=Opportunity%20for%20Rahil">Send email</a>
+<a class="btn" href="https://www.linkedin.com/in/rahilmirchiwala" target="_blank" rel="noopener">Connect on LinkedIn</a>
+<a class="btn" href="https://github.com/RahilMirchiwala" target="_blank" rel="noopener">View GitHub</a>
+</div>
+</footer>
+<script>
+document.querySelectorAll('#skills dd').forEach(d=>{
+  const items=d.textContent.split(', ');
+  d.className='chips';
+  d.replaceChildren(...items.map(t=>Object.assign(document.createElement('span'),{textContent:t})));
+});
+if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  const seen=new IntersectionObserver(items=>items.forEach(i=>{if(i.isIntersecting){i.target.classList.add('show');seen.unobserve(i.target)}}),{threshold:.1});
+  document.querySelectorAll('.box').forEach(b=>seen.observe(b));
+}
+</script>
+</body>
+</html>
